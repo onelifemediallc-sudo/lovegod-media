@@ -1,0 +1,496 @@
+[
+ {
+  "time": "07:00",
+  "label": "7:00 AM",
+  "kind": "Video: morning verse reel",
+  "media": "v1.mp4",
+  "poster": "v1.jpg",
+  "ref": "Psalm 30:5b",
+  "verses": 1,
+  "title": "Joy Comes in the Morning | Psalm 30:5b",
+  "music": "morning",
+  "scenes": [
+   [
+    0,
+    4.5,
+    "Whatever last night\nfelt like..."
+   ],
+   [
+    4.5,
+    15,
+    "weeping may endure\nfor a night,\nbut joy cometh\nin the morning."
+   ]
+  ],
+  "caption": "Saturday morning, and the sun came up again. 🌅\n\nMaybe last night was long. Maybe this whole week was. But David wrote this from experience: the night is real, the tears are real, and so is the morning God sends after them.\n\nYour night has an end. His joy has a start time.\n\nComment \"JOY COMETH\" if you're believing for your morning, and send this to someone who had a rough week.\n\nScripture: KJV",
+  "n": 1
+ },
+ {
+  "time": "08:00",
+  "label": "8:00 AM",
+  "kind": "Picture: verse graphic · paper",
+  "media": "p1.png",
+  "ref": "Psalm 19:1",
+  "verses": 1,
+  "alt": "Psalm 19:1 on a paper-style card",
+  "paper": {
+   "ref": "PSALM 19:1",
+   "verse": [
+    "The heavens declare",
+    "the glory of God;",
+    "and the firmament",
+    "sheweth his handywork."
+   ],
+   "hi": 1,
+   "tag": [
+    "Look up today.",
+    "He signed the sky."
+   ]
+  },
+  "caption": "Step outside this morning and look up for ten seconds. ☁️\n\nThat sky didn't happen by accident. Every sunrise, every star, every winter cloud is the Creator's handiwork, and it's preaching a sermon without saying a word.\n\nThe same God who painted the heavens knows your name and your Saturday plans.\n\nShare a photo or tell us in the comments: what's the sky doing where you are right now?\n\nScripture: KJV",
+  "motif": "mountains",
+  "layout": "A",
+  "accent": "yellow",
+  "n": 2
+ },
+ {
+  "time": "09:00",
+  "label": "9:00 AM",
+  "kind": "Video: verse reel",
+  "media": "v2.mp4",
+  "poster": "v2.jpg",
+  "ref": "Jeremiah 29:11",
+  "verses": 1,
+  "title": "Thoughts of Peace | Jeremiah 29:11",
+  "music": "sunrise",
+  "scenes": [
+   [
+    0,
+    4,
+    "God is thinking\nabout you."
+   ],
+   [
+    4,
+    9.5,
+    "For I know the thoughts\nthat I think toward you,\nsaith the LORD,"
+   ],
+   [
+    9.5,
+    15,
+    "thoughts of peace,\nand not of evil,\nto give you\nan expected end."
+   ]
+  ],
+  "caption": "God has thoughts about you. Not angry thoughts. Not \"what now?\" thoughts. Thoughts of peace. 🕊️\n\nThese words first went to people living in exile, far from home, wondering if God had forgotten them. He hadn't. He was already planning the ending.\n\nIf your life feels a long way from where you hoped it would be, He still knows the way home.\n\nTag someone who needs to hear that God isn't done with their story.\n\nScripture: KJV",
+  "n": 3
+ },
+ {
+  "time": "10:00",
+  "label": "10:00 AM",
+  "kind": "Video: verse reel",
+  "media": "v3.mp4",
+  "poster": "v3.jpg",
+  "ref": "Matthew 6:33",
+  "verses": 1,
+  "title": "Seek First | Matthew 6:33",
+  "music": "joy",
+  "scenes": [
+   [
+    0,
+    6.5,
+    "But seek ye first\nthe kingdom of God,\nand his righteousness;"
+   ],
+   [
+    6.5,
+    15,
+    "and all these things\nshall be added\nunto you."
+   ]
+  ],
+  "caption": "The weekend to-do list is already loud, isn't it? 📝\n\nGroceries, laundry, Christmas shopping, that one project you keep putting off. Jesus isn't against any of it. He just puts it in order: seek Him first, and trust Him with \"all these things.\"\n\nFirst doesn't always mean first on the clock. It means first in your heart.\n\nWhat's one way you're putting God first this weekend? Share it below so someone else can borrow your idea.\n\nScripture: KJV",
+  "n": 4
+ },
+ {
+  "time": "10:30",
+  "label": "10:30 AM",
+  "kind": "Picture: engagement graphic",
+  "media": "p2.png",
+  "alt": "This or that? Christmas morning: hymns and carols, or Christmas worship songs on the radio?",
+  "lines": [
+   "This or that?",
+   "",
+   "Classic carols",
+   "like \"O Holy Night\"",
+   "or",
+   "new Christmas",
+   "worship songs?"
+  ],
+  "caption": "Settle a Christmas debate for us. 🎶\n\nSome of you can't make it through December without the old carols your grandparents sang. Others have a new worship playlist on repeat already.\n\nComment CLASSIC or NEW, and name the one song that makes it feel like Christmas to you. We might make a playlist from your answers!",
+  "n": 5
+ },
+ {
+  "time": "11:00",
+  "label": "11:00 AM",
+  "kind": "Video: question reel",
+  "media": "v4.mp4",
+  "poster": "v4.jpg",
+  "title": "Who Showed You Jesus? | Your Turn",
+  "music": "walk",
+  "ref": "YOUR TURN",
+  "scenes": [
+   [
+    0,
+    5,
+    "Think of one person\nwho made faith\nlook real to you."
+   ],
+   [
+    5,
+    10,
+    "Not perfect.\nJust real."
+   ],
+   [
+    10,
+    15,
+    "Who was it?\nTell us below."
+   ]
+  ],
+  "caption": "Somebody's faith rubbed off on you. 💛\n\nMaybe it was a teacher who prayed before class, a coach who lived it out, a neighbor who brought soup when nobody else showed up, or a friend who invited you to church one more time.\n\nWho was that person for you, and what did they do? Tell us in the comments. And if they're on Facebook, tag them and say thank you.",
+  "n": 6
+ },
+ {
+  "time": "11:30",
+  "label": "11:30 AM",
+  "kind": "Picture: verse graphic · paper",
+  "media": "p3.png",
+  "ref": "Nahum 1:7",
+  "verses": 1,
+  "alt": "Nahum 1:7 on a paper-style card",
+  "paper": {
+   "ref": "NAHUM 1:7",
+   "verse": [
+    "The LORD is good,",
+    "a strong hold in the day",
+    "of trouble; and he knoweth",
+    "them that trust in him."
+   ],
+   "hi": 0,
+   "tag": [
+    "Run to Him, not from Him.",
+    "He knows you by name."
+   ]
+  },
+  "caption": "Ever heard a sermon from Nahum? This little book hides one of the sweetest lines in Scripture. 🏰\n\nA strong hold was a fortress, the safest place in a war. God doesn't promise there won't be a day of trouble. He promises to be the walls around you when it comes. And He \"knoweth\" the ones who run to Him. Not just knows about them. Knows them.\n\nType \"THE LORD IS GOOD\" if He's been your strong hold, and share this with a friend in a hard season.\n\nScripture: KJV",
+  "motif": "book",
+  "layout": "A",
+  "accent": "yellow",
+  "n": 7
+ },
+ {
+  "time": "12:00",
+  "label": "12:00 PM",
+  "kind": "Video: verse reel",
+  "media": "v5.mp4",
+  "poster": "v5.jpg",
+  "ref": "Psalm 27:1",
+  "verses": 1,
+  "title": "Whom Shall I Fear? | Psalm 27:1",
+  "music": "praise",
+  "scenes": [
+   [
+    0,
+    7.5,
+    "The LORD is my light\nand my salvation;\nwhom shall I fear?"
+   ],
+   [
+    7.5,
+    15,
+    "the LORD is the strength\nof my life; of whom\nshall I be afraid?"
+   ]
+  ],
+  "caption": "Two questions. Same answer: nobody. 💡\n\nDavid had real enemies, real danger and real reasons to be scared. But when he looked at Who was standing with him, the fear lost its grip.\n\nYour fear may be a diagnosis, a bill, a conversation you're dreading. Say it out loud today: \"The LORD is the strength of my life.\"\n\nDrop a 💪 if you're standing on this today, and share it with someone who needs courage.\n\nScripture: KJV",
+  "n": 8
+ },
+ {
+  "time": "13:00",
+  "label": "1:00 PM",
+  "kind": "Video: verse reel",
+  "media": "v6.mp4",
+  "poster": "v6.jpg",
+  "ref": "Ephesians 2:8",
+  "verses": 1,
+  "title": "It Is the Gift of God | Ephesians 2:8",
+  "music": "grace",
+  "scenes": [
+   [
+    0,
+    3.5,
+    "You can't earn it."
+   ],
+   [
+    3.5,
+    9.5,
+    "For by grace are ye saved\nthrough faith; and that\nnot of yourselves:"
+   ],
+   [
+    9.5,
+    15,
+    "it is the gift\nof God:"
+   ]
+  ],
+  "caption": "Grace means you can stop trying to earn what's already been given. 🎁\n\nNo amount of good behavior gets you in, and no failure is big enough to keep you out once you trust Jesus. Salvation isn't a paycheck. It's a gift, wrapped in a manger and paid for on a cross.\n\nIn a month full of gift giving, this is the one that matters most.\n\nType \"GIFT OF GOD\" if you've received it, and share this with someone who still thinks they have to be good enough.\n\nScripture: KJV",
+  "n": 9
+ },
+ {
+  "time": "14:00",
+  "label": "2:00 PM",
+  "kind": "Picture: prayer prompt",
+  "media": "p4.png",
+  "alt": "Who's missing a seat at your table this Christmas? Write their name below and we'll pray with you.",
+  "lines": [
+   "Who's missing a seat",
+   "at your table",
+   "this Christmas?",
+   "",
+   "Write their name below.",
+   "We'll pray with you."
+  ],
+  "caption": "The holidays are beautiful, and for a lot of us, they're also heavy. 🕯️\n\nMaybe there's an empty chair this year. A loved one who passed, a family member who isn't speaking to you, a child far from home or far from God.\n\nWrite their first name in the comments. You don't have to explain. Then pray for the names above yours. Nobody grieves or waits alone here.",
+  "n": 10
+ },
+ {
+  "time": "15:00",
+  "label": "3:00 PM",
+  "kind": "Video: engagement reel",
+  "media": "v7.mp4",
+  "poster": "v7.jpg",
+  "title": "Finish the Sentence | Your Turn",
+  "music": "hope",
+  "ref": "FILL IN THE BLANK",
+  "scenes": [
+   [
+    0,
+    6,
+    "Finish the sentence:"
+   ],
+   [
+    6,
+    15,
+    "\"This year, God\ntaught me...\""
+   ]
+  ],
+  "caption": "Fill in the blank. ✍️\n\n\"This year, God taught me ______.\"\n\nPatience? Trust? That I'm stronger than I thought? That He shows up right on time, even when it feels late?\n\nFinish the sentence in the comments. Your one line might be exactly what someone scrolling by needs to read today.",
+  "n": 11
+ },
+ {
+  "time": "15:30",
+  "label": "3:30 PM",
+  "kind": "Picture: engagement graphic",
+  "media": "p5.png",
+  "alt": "Type AMEN if God has answered a prayer you almost gave up on.",
+  "lines": [
+   "Type AMEN",
+   "if God answered a prayer",
+   "you almost",
+   "gave up on."
+  ],
+  "caption": "Some prayers get answered in a day. Some take years. 🙌\n\nIf you've ever prayed something so long you stopped expecting an answer, and then God came through, type AMEN.\n\nBonus: share it in a sentence. Somebody reading is on year five of the same prayer and needs to know it's not over.",
+  "n": 12
+ },
+ {
+  "time": "16:00",
+  "label": "4:00 PM",
+  "kind": "Video: verse reel",
+  "media": "v8.mp4",
+  "poster": "v8.jpg",
+  "ref": "James 1:5",
+  "verses": 1,
+  "title": "Ask for Wisdom | James 1:5",
+  "music": "psalm",
+  "scenes": [
+   [
+    0,
+    4,
+    "Don't know\nwhat to do?"
+   ],
+   [
+    4,
+    10,
+    "If any of you lack wisdom,\nlet him ask of God,\nthat giveth to all men\nliberally, and upbraideth not;"
+   ],
+   [
+    10,
+    15,
+    "and it shall\nbe given him."
+   ]
+  ],
+  "caption": "Stuck on a decision? You're allowed to ask. 🧭\n\n\"Upbraideth not\" means He won't scold you for asking. God isn't annoyed by your questions about the job, the relationship, the move or the money. He gives wisdom generously to anyone who comes to Him.\n\nWhat decision are you praying about right now? Leave a word or two below and let's ask God for wisdom together.\n\nScripture: KJV",
+  "n": 13
+ },
+ {
+  "time": "17:00",
+  "label": "5:00 PM",
+  "kind": "Picture: verse graphic · teal",
+  "media": "p6.png",
+  "ref": "2 Timothy 1:7",
+  "verses": 1,
+  "alt": "2 Timothy 1:7 on a solid teal card",
+  "lines": [
+   "For God hath not given us",
+   "the spirit of fear;",
+   "but of power,",
+   "and of love,",
+   "and of a sound mind."
+  ],
+  "tref": "2 TIMOTHY 1:7 (KJV)",
+  "caption": "Fear is a feeling. It's not your identity. 🔥\n\nPaul wrote this to a young pastor named Timothy who was facing pressure and probably second-guessing himself. Paul's reminder: that timid, anxious spirit didn't come from God. What God gave you is power, love and a steady, sound mind.\n\nThat's who you are in Him, even on the shaky days.\n\nShare this with someone who's been battling anxiety lately, and remind them they're not alone.\n\nScripture: KJV",
+  "n": 14
+ },
+ {
+  "time": "17:30",
+  "label": "5:30 PM",
+  "kind": "Video: prayer reel",
+  "media": "v9.mp4",
+  "poster": "v9.jpg",
+  "title": "Saturday Evening Prayer | Type AMEN",
+  "music": "worship_bed",
+  "ref": "PRAY WITH US",
+  "scenes": [
+   [
+    0,
+    5,
+    "Lord, thank You\nfor carrying us\nthrough this week."
+   ],
+   [
+    5,
+    10,
+    "Quiet the worry.\nHeal the hurting.\nRestore the weary."
+   ],
+   [
+    10,
+    15,
+    "Prepare our hearts\nfor Your day tomorrow.\nIn Jesus' name. Amen."
+   ]
+  ],
+  "caption": "Let's slow down and pray before the weekend gets away. 🙏\n\nRead it along with the video, out loud if you can. Thank Him for the week behind you, hand Him the worries in front of you, and ask Him to get your heart ready for church tomorrow.\n\nIf you prayed with us, type AMEN. Then share this so someone else can pray it tonight too.",
+  "n": 15
+ },
+ {
+  "time": "18:00",
+  "label": "6:00 PM",
+  "kind": "Picture: humor / church life",
+  "media": "p7.png",
+  "alt": "Me in July: I'll start Christmas shopping early this year. Me on December 5th: Lord, give me strength and a parking spot.",
+  "lines": [
+   "Me in July:",
+   "\"I'll start Christmas",
+   "shopping early this year.\"",
+   "",
+   "Me on December 5th:",
+   "\"Lord, give me strength",
+   "and a parking spot.\""
+  ],
+  "caption": "Raise your hand if you prayed in a parking lot today. 🙋🎁😂\n\nThe road to Christmas is paved with good intentions and full shopping carts. Grace for every one of us still \"almost done.\"\n\nTag the friend who already finished their shopping (we're proud of you, and a little jealous).",
+  "n": 16
+ },
+ {
+  "time": "19:00",
+  "label": "7:00 PM",
+  "kind": "Video: verse reel",
+  "media": "v10.mp4",
+  "poster": "v10.jpg",
+  "ref": "Isaiah 7:14",
+  "verses": 1,
+  "title": "Immanuel | Isaiah 7:14",
+  "music": "still",
+  "scenes": [
+   [
+    0,
+    7,
+    "Therefore the Lord himself\nshall give you a sign;"
+   ],
+   [
+    7,
+    15,
+    "Behold, a virgin shall\nconceive, and bear a son,\nand shall call his name\nImmanuel."
+   ]
+  ],
+  "caption": "Written about 700 years before Bethlehem. ✨\n\nIsaiah spoke this promise long before Mary ever held her baby boy. God kept His word right on time, and the name He chose says it all: Immanuel, \"God with us.\"\n\nNot God far off. Not God watching from a distance. God with us, in the middle of our mess and our Christmas lights.\n\nType \"IMMANUEL\" and share this as we count down to Christmas.\n\nScripture: KJV",
+  "n": 17
+ },
+ {
+  "time": "19:30",
+  "label": "7:30 PM",
+  "kind": "Picture: verse graphic · paper",
+  "media": "p8.png",
+  "ref": "Psalm 16:11",
+  "verses": 1,
+  "alt": "Psalm 16:11 on a paper-style card",
+  "paper": {
+   "ref": "PSALM 16:11",
+   "verse": [
+    "Thou wilt shew me the path",
+    "of life: in thy presence",
+    "is fulness of joy;",
+    "at thy right hand there are",
+    "pleasures for evermore."
+   ],
+   "hi": 2,
+   "tag": [
+    "Real joy has an address:",
+    "close to Him."
+   ]
+  },
+  "caption": "The world sells joy in packages. God offers it in His presence. 🌿\n\nThis Christmas season will try to convince you that the perfect gift or the perfect gathering will make you happy. David found something better: the path of life, walking close to God, where joy is full and doesn't run out.\n\nComment a word that describes where you find joy in God's presence: worship, prayer, nature, the Word?\n\nScripture: KJV",
+  "motif": "candle",
+  "layout": "B",
+  "accent": "teal",
+  "n": 18
+ },
+ {
+  "time": "20:00",
+  "label": "8:00 PM",
+  "kind": "Video: night verse reel",
+  "media": "v11.mp4",
+  "poster": "v11.jpg",
+  "ref": "John 14:27a",
+  "verses": 1,
+  "title": "My Peace I Give | John 14:27a",
+  "music": "night",
+  "scenes": [
+   [
+    0,
+    7,
+    "Peace I leave with you,\nmy peace I give\nunto you:"
+   ],
+   [
+    7,
+    15,
+    "not as the world giveth,\ngive I unto you."
+   ]
+  ],
+  "caption": "The world's peace says, \"Everything has to be fixed before you can rest.\" 🌙\n\nJesus offers a different kind. He said these words the night before the cross, with everything about to fall apart, and He still had peace to give away.\n\nYou can have His peace tonight, even if tomorrow's still uncertain.\n\nLeave a 🕊️ in the comments if you're receiving His peace tonight, and tag someone who can't seem to switch off their mind.\n\nScripture: KJV",
+  "n": 19
+ },
+ {
+  "time": "21:30",
+  "label": "9:30 PM",
+  "kind": "Video: night verse reel",
+  "media": "v12.mp4",
+  "poster": "v12.jpg",
+  "ref": "Psalm 127:2b",
+  "verses": 1,
+  "title": "He Gives His Beloved Sleep | Psalm 127:2b",
+  "music": "lullaby",
+  "scenes": [
+   [
+    0,
+    6,
+    "You can put\nthe phone down now."
+   ],
+   [
+    6,
+    15,
+    "for so he giveth\nhis beloved sleep."
+   ]
+  ],
+  "caption": "Hey, you. Yes, still scrolling. 😴\n\nThe verse before this line talks about rising early and staying up late, worrying and working to hold it all together. Then God says: rest. He gives sleep to the ones He loves. Your worth isn't measured by how much you got done.\n\nSay goodnight in the comments, then put the phone down. He's awake all night so you don't have to be.\n\nScripture: KJV",
+  "n": 20
+ }
+]
