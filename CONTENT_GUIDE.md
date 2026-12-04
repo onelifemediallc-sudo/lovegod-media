@@ -42,7 +42,7 @@ This is the rulebook for the daily posting run. Follow it exactly.
 - NASB history (Lockman 1,000-verse limit): 24 different NASB verses were posted Oct 24 – Oct 28, 2026. No new NASB verses are added after Oct 28, so the NASB count stays at 24 and no 900/1,000 warnings are needed. Don't reuse NASB wording; if a verse that was posted in NASB comes up again, quote it in KJV.
 - The preview summary shows the number of KJV verses in tomorrow's posts (no running 1,000 total needed).
 
-## Daily mix at 8 posts/day (Oct 25 – Nov 7, 2026; Eastern time)
+## Old daily mix at 8 posts/day (Oct 25 – Dec 4, 2026; replaced by 20/day below)
 Times are based on Metricool's best-time data for the Page (peaks around 10 AM–12 PM and 4–6 PM; weakest before 7 AM and after 9 PM).
 | Time | Type |
 |---|---|
@@ -58,8 +58,40 @@ Times are based on Metricool's best-time data for the Page (peaks around 10 AM�
 - Goal right now: reach new people who want faith content. Reels for discovery; captions built to be shared ("Share this with someone who…", "Tag a friend who…").
 - Once a week (Sundays), check Metricool's getBestTimeToPostByNetwork (facebook, America/New_York) and the Page's post analytics. If the best hours have clearly shifted, adjust the times and tell Dustin.
 
+## 20 posts/day: 8 picture posts + 12 videos (Dustin's decision, Dec 3, 2026; replaces the 8-post table above)
+Dustin: "I want 20 posts a day to go out now. I want to do 8 picture posts and 12 videos." Starts with the posts for **Sat Dec 5, 2026** and stays until Dustin changes it. No text-only posts in this mix.
+
+| # | Time (ET) | Type |
+|---|---|---|
+| 1 | 7:00 AM | Video: morning verse reel |
+| 2 | 8:00 AM | Picture: verse graphic (paper) |
+| 3 | 9:00 AM | Video: verse reel |
+| 4 | 10:00 AM | Video: verse reel |
+| 5 | 10:30 AM | Picture: engagement graphic (fill in the blank, this-or-that, "Type AMEN if…") |
+| 6 | 11:00 AM | Video: question reel (a short reflection that ends in a question to answer in the comments; no verse needed) |
+| 7 | 11:30 AM | Picture: verse graphic (paper) |
+| 8 | 12:00 PM | Video: verse reel |
+| 9 | 1:00 PM | Video: verse reel |
+| 10 | 2:00 PM | Picture: prayer prompt graphic (invite prayer requests or pray for something specific) |
+| 11 | 3:00 PM | Video: engagement reel ("Type AMEN if…", this-or-that, fill in the blank) |
+| 12 | 3:30 PM | Picture: engagement graphic |
+| 13 | 4:00 PM | Video: verse reel |
+| 14 | 5:00 PM | Picture: verse graphic (solid teal) |
+| 15 | 5:30 PM | Video: prayer reel (a short original prayer on screen; "Type AMEN") |
+| 16 | 6:00 PM | Picture: humor / church-life graphic |
+| 17 | 7:00 PM | Video: verse reel |
+| 18 | 7:30 PM | Picture: verse graphic (paper) |
+| 19 | 8:00 PM | Video: night verse reel (rest / peace / trust) |
+| 20 | 9:30 PM | Video: night verse reel (rest / peace / trust) |
+
+- Totals: 8 pictures (4 verse graphics, 2 engagement, 1 prayer prompt, 1 humor) and 12 videos (9 verse reels, 1 question reel, 1 engagement reel, 1 prayer reel). About 13 different verses a day; never the same verse twice in a day. Reusing verses from `verse-log.csv` is fine with a new caption and wording, but not within about 3 weeks.
+- File names: pictures `p1.png`…`p8.png` in time order; videos `v1.mp4`…`v12.mp4` in time order, each with a `vN.jpg` poster frame.
+- Videos are all made with `tools/reel.py`. Give each of the 12 a different music track (there are 12 original tracks in `tools/`: morning, sunrise, joy, praise, hope, walk and grace for daytime; psalm, still, night, lullaby and worship_bed for evening). Vary scene count (2–3), pacing and the opening line so the 12 don't look like copies of each other.
+- Captions: every post gets its own original caption; no two captions in a day open the same way. Keep inviting comments, shares and tags, but vary the call to action.
+- Watch for repetitive-content signals (falling reach per post, Facebook warnings) and tell Dustin if they show up.
+
 ## Volume plan (Dustin's decision, Oct 24, 2026)
-- **8 posts/day for the first 30 days: Oct 25 – Nov 23, 2026.** Use the 8-post schedule above. Do not increase volume on your own.
+- **8 posts/day for the first 30 days: Oct 25 – Nov 23, 2026**, continued through Dec 4. **From Dec 5, 2026: 20 posts/day (8 pictures + 12 videos), Dustin's decision Dec 3** (see the 20-post table above). Do not change volume on your own.
 - **Nov 23 run: 30-day evaluation.** In that morning's preview message, include a short 30-day report from Metricool analytics and the Professional Dashboard if available: total reach/views, followers gained, best and worst post types, best times, and earnings if visible. Then recommend whether to move toward 20 posts/day. Dustin decides; keep 8/day until he says otherwise.
 - Dustin's goal: eventually 20 posts/day, earning $20–$40/day at first, with $100/day as the long-term target. The test window is 60 days.
 - If Dustin approves more posts, use this mix as a guide:
@@ -70,7 +102,7 @@ Times are based on Metricool's best-time data for the Page (peaks around 10 AM�
 | 16 | 3 | 5 | 3 | 2 | 2 | 1 |
 | 20 | 3 | 6 | 4 | 3 | 2 | 2 |
 
-- For 8/day use the exact times in the 8-post table. For 12+/day (only after Dustin approves), spread posts between 7:00 AM and 10:00 PM, putting more of them in the peak windows (about 9 AM–1 PM and 3–7 PM) and fewer early or late; reels around 10 AM, 1 PM (when there are 3) and 8 PM; don't put two verse graphics back to back; keep humor in the evening.
+- At 20/day use the exact times and types in the 20-post table (8 pictures + 12 videos, Dustin's mix, which replaces the 20/day row of the mix table). For other volumes Dustin approves later (only after Dustin approves), spread posts between 7:00 AM and 10:00 PM, putting more of them in the peak windows (about 9 AM–1 PM and 3–7 PM) and fewer early or late; reels around 10 AM, 1 PM (when there are 3) and 8 PM; don't put two verse graphics back to back; keep humor in the evening.
 - Prayer prompt = a graphic or text post inviting people to share prayer requests or pray for something specific (no verse needed).
 - Keep about half of each day non-verse to avoid repetitive, mass-produced patterns. Reusing popular verses already in verse-log.csv (with a new caption and design wording) is fine at 16–20 posts/day, as long as the same verse isn't used twice in one day or too close together.
 - Each week, include a one-line reach/engagement trend in the preview message (Metricool analytics), so Dustin can see how the ramp is landing.
@@ -80,7 +112,7 @@ Times are based on Metricool's best-time data for the Page (peaks around 10 AM�
 - Make with `tools/reel.py` → `make(scenes, ref, music, out, notice=KJV_NOTICE)`: 1080x1920, 15 seconds, 2–3 scenes, verse text in yellow Lora on teal, white reference, "Love God." and the KJV notice line.
 - Use explicit line breaks (`\n`) so lines break naturally; check frames so no single word sits alone on a line.
 - Music: rotate the original tracks in `tools/` (`music_morning_15s.wav` for morning reels; `music_night_15s.wav` for night reels; `music_hope_15s.wav` and `worship_bed_15s.wav` to vary). Never use copyrighted music.
-- Save as `media/YYYY-MM-DD/r1.mp4` (morning) and `r2.mp4` (night).
+- Save as `media/YYYY-MM-DD/v1.mp4` … `v12.mp4` in time order, each with a `vN.jpg` poster frame (before Dec 5: `r1.mp4` morning and `r2.mp4` night).
 - Schedule with `facebookData` `{"type":"REEL","title":"<short title | reference>"}` and the video URL in `media`.
 - Never use the same verse twice in one day across reels and graphics.
 - Vary verses, topics and prompts day to day. Never repeat a caption. Avoid near-identical posts (Meta penalizes repetitive, mass-produced content).
@@ -104,8 +136,8 @@ Times are based on Metricool's best-time data for the Page (peaks around 10 AM�
 
 ## Daily workflow (scheduled run at about 7:45 AM Eastern)
 1. Read this guide and `verse-log.csv`.
-2. Plan tomorrow's posts using the Volume plan (8/day unless Dustin has approved more); look up each verse's KJV wording.
-3. Make the graphics with `tools/brand.py` and the two reels with `tools/reel.py`; save to `media/YYYY-MM-DD/` (tomorrow's date), e.g. `media/2026-10-26/p1.png`, `r1.mp4`, plus `r1.jpg`/`r2.jpg` poster frames.
+2. Plan tomorrow's posts using the 20-post table (8 pictures + 12 videos); look up each verse's KJV wording.
+3. Make the 8 pictures with `tools/paper.py` / `tools/brand.py` and the 12 videos with `tools/reel.py`; save to `media/YYYY-MM-DD/` (tomorrow's date) as `p1.png`…`p8.png` and `v1.mp4`…`v12.mp4` plus `v1.jpg`…`v12.jpg` poster frames, and the plan as `posts.json`.
 4. Commit and push to `main`. Image links: `https://raw.githubusercontent.com/onelifemediallc-sudo/lovegod-media/main/media/YYYY-MM-DD/pN.png`. Check each link returns 200.
 5. Schedule right away (automatic scheduling, from Dec 3, 2026): schedule each post in Metricool (brand/blog id `7633380`, timezone `America/New_York`, network `facebook`, `facebookData.type` = `POST`, `autoPublish` true; reels as `REEL` with the poster as `videoThumbnailUrl`) for tomorrow at its time (check getScheduledPosts first so nothing is doubled, and again after to confirm all are there; retry any missing post once). Then append the day's verses to `verse-log.csv` (version KJV) and paper cards to `ornament-log.csv`, commit and push.
 6. Publish the preview page (based on `tools/preview_template.html`) marked "Already scheduled. Reply to change or cancel any post.", showing every post in time order with graphic, caption, time, and the number of KJV verses in tomorrow's posts. Notify Dustin that tomorrow's posts are scheduled, with the preview link, and name any post that didn't get scheduled.
