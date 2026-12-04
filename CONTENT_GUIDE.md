@@ -87,7 +87,14 @@ Times are based on Metricool's best-time data for the Page (peaks around 10 AMâ€
 - Every post should invite engagement (comment, share, tag, type a word).
 - No made-up statistics, no fake engagement numbers on graphics, no real people's names.
 
-## Approval rule (Dustin's decision, Oct 26, 2026)
+## Automatic scheduling (Dustin's decision, Dec 3, 2026; replaces the approval wait below)
+- **Each morning run schedules tomorrow's posts in Metricool right away (about 8 AM Eastern), with no waiting for approval.** Dustin: "Let's move to automatic from 8am. If I decide to change I will tell you." This stays in place until Dustin says otherwise.
+- The morning run still builds the posts, publishes the preview page and notifies Dustin, but the preview and notification say the posts are **already scheduled** and he can reply to change or cancel any of them.
+- After scheduling, check getScheduledPosts for tomorrow: every planned post must be there. Retry any missing post once; if it still isn't scheduled, say exactly which posts are missing in the notification.
+- No 10 PM wake-up is needed. If Dustin asks for changes or says "cancel tomorrow", update or delete those posts in Metricool (and the graphics/logs) and confirm.
+- Log the verses and paper cards right after scheduling.
+
+## Old approval rule (Oct 26 â€“ Dec 3, 2026; replaced by automatic scheduling above)
 - **Nothing goes to Metricool until Dustin confirms, or until 10 PM Eastern that day passes with no reply (see below).** Each run builds tomorrow's posts and a preview, then waits for his reply.
 - Approval = a clear OK such as "post it", "approved" or "fine to post". Then schedule all posts and log the verses.
 - Changes requested â†’ redo them, republish the preview, and ask again. "Cancel tomorrow" â†’ schedule nothing.
@@ -100,10 +107,9 @@ Times are based on Metricool's best-time data for the Page (peaks around 10 AMâ€
 2. Plan tomorrow's posts using the Volume plan (8/day unless Dustin has approved more); look up each verse's KJV wording.
 3. Make the graphics with `tools/brand.py` and the two reels with `tools/reel.py`; save to `media/YYYY-MM-DD/` (tomorrow's date), e.g. `media/2026-10-26/p1.png`, `r1.mp4`, plus `r1.jpg`/`r2.jpg` poster frames.
 4. Commit and push to `main`. Image links: `https://raw.githubusercontent.com/onelifemediallc-sudo/lovegod-media/main/media/YYYY-MM-DD/pN.png`. Check each link returns 200.
-5. Publish the preview page (based on `tools/preview_template.html`) marked "Not scheduled yet: waiting for your OK", showing every post in time order with graphic, caption, time, and the number of KJV verses in tomorrow's posts. Notify Dustin that it's ready and won't post until he confirms.
-6. **Wait for Dustin's approval** until 10:00 PM Eastern that day. Do not schedule anything before approval or 10 PM, whichever comes first (see the 10 PM auto-post rule).
-7. After approval: schedule each post in Metricool (brand/blog id `7633380`, timezone `America/New_York`, network `facebook`, `facebookData.type` = `POST`, `autoPublish` true; reels as `REEL` with the poster as `videoThumbnailUrl`) for tomorrow at its time. Then append the day's verses to `verse-log.csv` (version KJV), commit and push, and confirm to Dustin.
-8. If Dustin asks for changes after scheduling, update or delete those posts in Metricool (and the graphic/log) and confirm.
+5. Schedule right away (automatic scheduling, from Dec 3, 2026): schedule each post in Metricool (brand/blog id `7633380`, timezone `America/New_York`, network `facebook`, `facebookData.type` = `POST`, `autoPublish` true; reels as `REEL` with the poster as `videoThumbnailUrl`) for tomorrow at its time (check getScheduledPosts first so nothing is doubled, and again after to confirm all are there; retry any missing post once). Then append the day's verses to `verse-log.csv` (version KJV) and paper cards to `ornament-log.csv`, commit and push.
+6. Publish the preview page (based on `tools/preview_template.html`) marked "Already scheduled. Reply to change or cancel any post.", showing every post in time order with graphic, caption, time, and the number of KJV verses in tomorrow's posts. Notify Dustin that tomorrow's posts are scheduled, with the preview link, and name any post that didn't get scheduled.
+7. If Dustin asks for changes after scheduling, update or delete those posts in Metricool (and the graphic/log) and confirm.
 
 ## Dustin's own reels
 - Dustin will sometimes record reels of himself (a verse thought, a prayer, a testimony). These are the page's most valuable content.
