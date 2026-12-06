@@ -1,0 +1,504 @@
+[
+ {
+  "time": "07:00",
+  "label": "7:00 AM",
+  "kind": "Video: morning verse reel",
+  "ref": "Psalm 55:17",
+  "verses": 1,
+  "title": "Evening, Morning and Noon | Psalm 55:17",
+  "music": "morning",
+  "scenes": [
+   [
+    0,
+    4,
+    "Monday.\nPray first."
+   ],
+   [
+    4,
+    10,
+    "Evening, and morning,\nand at noon,\nwill I pray,\nand cry aloud:"
+   ],
+   [
+    10,
+    15,
+    "and he shall\nhear my voice."
+   ]
+  ],
+  "caption": "New week, same faithful God. ☀️\n\nDavid wrote this while his world was falling apart: betrayed by a close friend, surrounded by trouble. His plan wasn't to pray once and hope. It was evening, morning and noon. All day long, he kept talking to God, and he was sure of one thing: God was listening.\n\nYou don't need perfect words this Monday. Just keep the conversation going.\n\nComment \"MORNING, NOON AND NIGHT\" if you're committing to pray through this week with us.\n\nScripture: KJV",
+  "n": 1,
+  "media": "v1.mp4",
+  "poster": "v1.jpg"
+ },
+ {
+  "time": "08:00",
+  "label": "8:00 AM",
+  "kind": "Picture: verse graphic · paper",
+  "ref": "Proverbs 16:3",
+  "verses": 1,
+  "paper": {
+   "ref": "PROVERBS 16:3",
+   "verse": [
+    "Commit thy works",
+    "unto the LORD, and",
+    "thy thoughts shall",
+    "be established."
+   ],
+   "hi": 0,
+   "tag": [
+    "Hand Him your Monday.",
+    "He'll steady your mind."
+   ]
+  },
+  "caption": "Your to-do list is probably already waiting for you. 📝\n\n\"Commit\" here means to roll something over onto someone else, like handing off a heavy load. Give God the work in front of you this week, the meetings, the shifts, the laundry, the homework, and watch what happens to the anxious, scattered thoughts. He settles them.\n\nWhat's one thing on your plate this week you want to hand over to God? Write it below, and let's commit it to Him together.\n\nScripture: KJV",
+  "n": 2,
+  "media": "p1.png",
+  "motif": "cross",
+  "layout": "A",
+  "accent": "yellow",
+  "alt": "Proverbs 16:3 on a paper-style card"
+ },
+ {
+  "time": "09:00",
+  "label": "9:00 AM",
+  "kind": "Video: verse reel",
+  "ref": "2 Corinthians 4:16",
+  "verses": 1,
+  "title": "Renewed Day by Day | 2 Corinthians 4:16",
+  "music": "grace",
+  "scenes": [
+   [
+    0,
+    3.5,
+    "Tired?\nRead this."
+   ],
+   [
+    3.5,
+    9,
+    "For which cause\nwe faint not;\nbut though our\noutward man perish,"
+   ],
+   [
+    9,
+    15,
+    "yet the inward man\nis renewed\nday by day."
+   ]
+  ],
+  "caption": "Some mornings the body feels every one of its years. 😮‍💨\n\nPaul knew that feeling. Beaten, shipwrecked, worn out. But he said the real you, the inside you, gets renewed day by day. Not once a year at a conference. Daily. Today counts.\n\nYour energy may be low, but His supply for your soul isn't.\n\nSend this to someone who's running on fumes this Monday.\n\nScripture: KJV",
+  "n": 3,
+  "media": "v2.mp4",
+  "poster": "v2.jpg"
+ },
+ {
+  "time": "10:00",
+  "label": "10:00 AM",
+  "kind": "Video: verse reel",
+  "ref": "Isaiah 12:2a",
+  "verses": 1,
+  "title": "I Will Trust | Isaiah 12:2a",
+  "music": "praise",
+  "scenes": [
+   [
+    0,
+    6.5,
+    "Behold,\nGod is my salvation;"
+   ],
+   [
+    6.5,
+    15,
+    "I will trust,\nand not be afraid"
+   ]
+  ],
+  "caption": "Fear makes a lot of noise. Trust is a decision. 💪\n\nIsaiah didn't say \"I will never feel afraid.\" He said, \"I will trust.\" That's a choice you make with your feet on the floor, even when your stomach is in knots.\n\nGod is your salvation. Not your boss, not your bank account, not your own strength. Him.\n\nSay it out loud today: \"I will trust.\" Then type it in the comments so someone scrolling sees it too.\n\nScripture: KJV",
+  "n": 4,
+  "media": "v3.mp4",
+  "poster": "v3.jpg"
+ },
+ {
+  "time": "10:30",
+  "label": "10:30 AM",
+  "kind": "Picture: engagement graphic",
+  "lines": [
+   "Rate your Monday",
+   "from 1 to 10.",
+   "",
+   "Then name one thing",
+   "you're thankful for",
+   "anyway."
+  ],
+  "size": 68,
+  "alt": "Rate your Monday from 1 to 10. Then name one thing you're thankful for anyway.",
+  "caption": "Be honest, we can take it. 😅\n\nMaybe it's a 9 because the coffee was perfect. Maybe it's a 2 because the car wouldn't start. Either way, there's something to thank God for.\n\nDrop your number and your one \"thankful anyway\" below. Bonus points if you make us laugh.",
+  "n": 5,
+  "media": "p2.png"
+ },
+ {
+  "time": "11:00",
+  "label": "11:00 AM",
+  "kind": "Video: question reel",
+  "ref": "YOUR TURN",
+  "title": "What Are You Carrying This Week? | Your Turn",
+  "music": "hope",
+  "scenes": [
+   [
+    0,
+    5,
+    "One question\nfor your Monday:"
+   ],
+   [
+    5,
+    15,
+    "What prayer\nare you carrying\ninto this week?"
+   ]
+  ],
+  "caption": "Every week starts with something on our hearts. 💭\n\nA job interview. A doctor's appointment. A kid who's struggling. A marriage that needs a fresh start. A quiet hope you haven't said out loud yet.\n\nWhat's yours? Answer in the comments, even if it's just one word. Then pick someone else's answer and pray for them before you scroll on.",
+  "n": 6,
+  "media": "v4.mp4",
+  "poster": "v4.jpg"
+ },
+ {
+  "time": "11:30",
+  "label": "11:30 AM",
+  "kind": "Picture: verse graphic · paper",
+  "ref": "Psalm 34:4",
+  "verses": 1,
+  "paper": {
+   "ref": "PSALM 34:4",
+   "verse": [
+    "I sought the LORD,",
+    "and he heard me,",
+    "and delivered me",
+    "from all my fears."
+   ],
+   "hi": 3,
+   "tag": [
+    "Not some of them.",
+    "All of them."
+   ]
+  },
+  "caption": "Read the last three words again: all my fears. 🙌\n\nDavid wrote this right after a terrifying season, running for his life, even pretending to be out of his mind to escape a king. And his testimony was simple: I looked for God, He answered, and He set me free from every fear.\n\nWhat fear do you need God to deliver you from this week? You can name it in the comments or just type \"ALL OF THEM.\" We're praying with you.\n\nScripture: KJV",
+  "n": 7,
+  "media": "p3.png",
+  "motif": "anchor",
+  "layout": "A",
+  "accent": "yellow",
+  "alt": "Psalm 34:4 on a paper-style card"
+ },
+ {
+  "time": "12:00",
+  "label": "12:00 PM",
+  "kind": "Video: verse reel",
+  "ref": "Matthew 5:14",
+  "verses": 1,
+  "title": "The Light of the World | Matthew 5:14",
+  "music": "sunrise",
+  "scenes": [
+   [
+    0,
+    3.5,
+    "Jesus said\nthis about you:"
+   ],
+   [
+    3.5,
+    9,
+    "Ye are the light\nof the world."
+   ],
+   [
+    9,
+    15,
+    "A city that is\nset on an hill\ncannot be hid."
+   ]
+  ],
+  "caption": "Jesus didn't say \"try to be a light.\" He said you ARE one. ✨\n\nThe lunch break, the break room, the school pickup line, the checkout lane: those are your hilltops. A kind word, a patient answer, an honest day's work. People notice light, especially in December when the days are short.\n\nTag someone who has been a light in your life this year.\n\nScripture: KJV",
+  "n": 8,
+  "media": "v5.mp4",
+  "poster": "v5.jpg"
+ },
+ {
+  "time": "13:00",
+  "label": "1:00 PM",
+  "kind": "Video: verse reel",
+  "ref": "1 Corinthians 16:14",
+  "verses": 1,
+  "title": "Done With Charity | 1 Corinthians 16:14",
+  "music": "joy",
+  "scenes": [
+   [
+    0,
+    5.5,
+    "Seven words\nfor your whole week."
+   ],
+   [
+    5.5,
+    15,
+    "Let all\nyour things\nbe done\nwith charity."
+   ]
+  ],
+  "caption": "Short verse. Big assignment. ❤️\n\nIn the KJV, \"charity\" means love, the giving, patient kind of love from 1 Corinthians 13. Paul says to let it run through all your things. The email you answer. The way you drive in holiday traffic. How you talk to the cashier and to the people at home.\n\nWhich \"thing\" is hardest to do with love for you right now? Be real with us below.\n\nScripture: KJV",
+  "n": 9,
+  "media": "v6.mp4",
+  "poster": "v6.jpg"
+ },
+ {
+  "time": "14:00",
+  "label": "2:00 PM",
+  "kind": "Picture: prayer prompt",
+  "lines": [
+   "Where will you be",
+   "this week?",
+   "",
+   "Work. School. Hospital.",
+   "Home with the kids.",
+   "",
+   "Tell us. We'll pray",
+   "for you there."
+  ],
+  "size": 62,
+  "alt": "Where will you be this week? Work, school, hospital, home with the kids. Tell us and we'll pray for you there.",
+  "caption": "Let's pray for each other by place this week. 🙏\n\nThe nurse on night shift. The teacher with a full classroom. The parent at home with a toddler and no break in sight. The one sitting in a hospital waiting room.\n\nComment where you'll spend most of this week. Then pray for the person who commented right before you. God knows every address.",
+  "n": 10,
+  "media": "p4.png"
+ },
+ {
+  "time": "15:00",
+  "label": "3:00 PM",
+  "kind": "Video: engagement reel",
+  "ref": "THIS OR THAT",
+  "title": "White Lights or Colored Lights? | This or That",
+  "music": "walk",
+  "scenes": [
+   [
+    0,
+    4,
+    "Christmas lights.\nPick one."
+   ],
+   [
+    4,
+    9.5,
+    "Classic white\nor\nevery color?"
+   ],
+   [
+    9.5,
+    15,
+    "Either way,\nthey point us to\nthe Light of the world."
+   ]
+  ],
+  "caption": "This one divides families. 🎄\n\nTeam white: clean, cozy, elegant. Team color: joyful, a little chaotic, just like Christmas morning.\n\nComment WHITE or COLOR and tell us which house you grew up in. And every time you plug those lights in this month, remember who they're pointing to.",
+  "n": 11,
+  "media": "v7.mp4",
+  "poster": "v7.jpg"
+ },
+ {
+  "time": "15:30",
+  "label": "3:30 PM",
+  "kind": "Picture: engagement graphic",
+  "lines": [
+   "Name a hymn",
+   "your grandmother",
+   "used to sing."
+  ],
+  "size": 82,
+  "alt": "Name a hymn your grandmother used to sing.",
+  "caption": "Some songs carry whole generations of faith. 🎵\n\nMaybe she hummed it while she cooked, or sang it loud and a little off-key in the third pew. Maybe it's the song you still hear in your head when life gets hard.\n\nType the hymn in the comments. Let's fill this post with the songs that raised us, and share it with your family so they can add theirs.",
+  "n": 12,
+  "media": "p5.png"
+ },
+ {
+  "time": "16:00",
+  "label": "4:00 PM",
+  "kind": "Video: verse reel",
+  "ref": "Psalm 138:8a",
+  "verses": 1,
+  "title": "He Will Perfect It | Psalm 138:8a",
+  "music": "psalm",
+  "scenes": [
+   [
+    0,
+    5,
+    "That thing\nthat worries you?"
+   ],
+   [
+    5,
+    15,
+    "The LORD\nwill perfect\nthat which\nconcerneth me"
+   ]
+  ],
+  "caption": "\"Concerneth me\" covers a lot of ground. 🛠️\n\nYour kids. Your health. Your unfinished plans. That situation you keep replaying at night. David says God will perfect it, finish it, bring it to completion. He doesn't leave His work half done.\n\nWhat's something that concerns you today? Leave it with Him, and comment \"HE WILL FINISH IT\" as a reminder to yourself.\n\nScripture: KJV",
+  "n": 13,
+  "media": "v8.mp4",
+  "poster": "v8.jpg"
+ },
+ {
+  "time": "17:00",
+  "label": "5:00 PM",
+  "kind": "Picture: verse graphic · teal",
+  "ref": "John 15:5a",
+  "verses": 1,
+  "lines": [
+   "I am the vine,",
+   "ye are the branches:",
+   "He that abideth in me,",
+   "and I in him, the same",
+   "bringeth forth much fruit"
+  ],
+  "tref": "JOHN 15:5a (KJV)",
+  "size": 60,
+  "alt": "John 15:5a on a solid teal card",
+  "caption": "Branches don't strain to grow fruit. They just stay connected. 🍇\n\nJesus said this the night before the cross. His instruction wasn't \"work harder.\" It was \"abide,\" stay close, stay connected. The fruit, the patience, the joy, the kindness, comes from Him flowing through you.\n\nIf you feel dried up at the end of this Monday, the answer isn't more hustle. It's more of Him.\n\nShare this with a friend who's been trying to do it all alone.\n\nScripture: KJV",
+  "n": 14,
+  "media": "p6.png"
+ },
+ {
+  "time": "17:30",
+  "label": "5:30 PM",
+  "kind": "Video: prayer reel",
+  "ref": "PRAY WITH US",
+  "title": "Monday Evening Prayer | Type AMEN",
+  "music": "still",
+  "scenes": [
+   [
+    0,
+    5,
+    "Father,\nthank You for\ngetting us\nthrough today."
+   ],
+   [
+    5,
+    10,
+    "Bless the work\nof our hands\nand rest our minds."
+   ],
+   [
+    10,
+    15,
+    "Tomorrow is Yours too.\nIn Jesus' name.\nAmen."
+   ]
+  ],
+  "caption": "Before dinner, before the evening gets busy, pause for fifteen seconds. 🕊️\n\nOne Monday down. Whatever happened today, the wins and the frustrations, bring it back to God and let Him carry what you can't.\n\nPray along with us, then type AMEN. If today was a rough one, add a 🙏 and we'll pray for you tonight.",
+  "n": 15,
+  "media": "v9.mp4",
+  "poster": "v9.jpg"
+ },
+ {
+  "time": "18:00",
+  "label": "6:00 PM",
+  "kind": "Picture: humor / church life",
+  "lines": [
+   "Me on December 1:",
+   "\"I'll do my Advent",
+   "reading every day.\"",
+   "",
+   "Me on December 7:",
+   "\"Tonight I read",
+   "days 1 through 7.\""
+  ],
+  "size": 62,
+  "alt": "Me on December 1: I'll do my Advent reading every day. Me on December 7: Tonight I read days 1 through 7.",
+  "caption": "No judgment here. We've all done the catch-up read. 📖😂\n\nThe good news? God's grace covers late starts too. The point isn't a perfect streak. It's showing up to meet Him, even if it's a marathon session on a Monday night.\n\nAre you on track or catching up? Tell us honestly, and tag your Advent reading buddy.",
+  "n": 16,
+  "media": "p7.png"
+ },
+ {
+  "time": "19:00",
+  "label": "7:00 PM",
+  "kind": "Video: verse reel",
+  "ref": "Luke 1:38a",
+  "verses": 1,
+  "title": "Be It Unto Me | Luke 1:38a",
+  "music": "worship_bed",
+  "scenes": [
+   [
+    0,
+    6,
+    "And Mary said,\nBehold the handmaid\nof the Lord;"
+   ],
+   [
+    6,
+    15,
+    "be it unto me\naccording to\nthy word."
+   ]
+  ],
+  "caption": "She was young, the news was overwhelming, and her whole future just changed. 🌟\n\nMary had questions, and she asked them. But her final answer was surrender: \"Be it unto me according to thy word.\" Yes before she understood everything. Yes before she saw the manger.\n\nIs God asking you for a \"yes\" this Christmas season? Comment \"YES, LORD\" if you're ready to trust Him with it.\n\nScripture: KJV",
+  "n": 17,
+  "media": "v10.mp4",
+  "poster": "v10.jpg"
+ },
+ {
+  "time": "19:30",
+  "label": "7:30 PM",
+  "kind": "Picture: verse graphic · paper",
+  "ref": "Psalm 119:114",
+  "verses": 1,
+  "paper": {
+   "ref": "PSALM 119:114",
+   "verse": [
+    "Thou art my hiding",
+    "place and my shield:",
+    "I hope in thy word."
+   ],
+   "hi": 2,
+   "tag": [
+    "Somewhere safe to land",
+    "at the end of the day."
+   ]
+  },
+  "caption": "Everybody needs a place to hide sometimes. 🛡️\n\nNot to run from life, but to catch your breath. The psalmist found it in God Himself: a hiding place when he needed shelter, a shield when he needed protection, and His Word when he needed hope.\n\nWhere do you run when you're overwhelmed? Tell us one verse that's been your hiding place, and share this with someone who needs a safe place tonight.\n\nScripture: KJV",
+  "n": 18,
+  "media": "p8.png",
+  "motif": "sparkles",
+  "layout": "B",
+  "accent": "teal",
+  "alt": "Psalm 119:114 on a paper-style card"
+ },
+ {
+  "time": "20:00",
+  "label": "8:00 PM",
+  "kind": "Video: night verse reel",
+  "ref": "Psalm 139:12",
+  "verses": 1,
+  "title": "The Night Shineth as the Day | Psalm 139:12",
+  "music": "night",
+  "scenes": [
+   [
+    0,
+    3.5,
+    "It's dark out.\nNot to Him."
+   ],
+   [
+    3.5,
+    9.5,
+    "Yea, the darkness\nhideth not from thee;\nbut the night shineth\nas the day:"
+   ],
+   [
+    9.5,
+    15,
+    "the darkness\nand the light\nare both alike\nto thee."
+   ]
+  ],
+  "caption": "December nights come early. Some seasons of life feel that way too. 🌙\n\nBut there is no darkness so deep that God squints to see you. Your dark night is as bright as noon to Him. He sees the way through, even when you can't see past tonight.\n\nTag someone walking through a dark season. Let them know God sees them, and so do you.\n\nScripture: KJV",
+  "n": 19,
+  "media": "v11.mp4",
+  "poster": "v11.jpg"
+ },
+ {
+  "time": "21:30",
+  "label": "9:30 PM",
+  "kind": "Video: night verse reel",
+  "ref": "Psalm 91:11",
+  "verses": 1,
+  "title": "He Shall Give His Angels Charge | Psalm 91:11",
+  "music": "lullaby",
+  "scenes": [
+   [
+    0,
+    5.5,
+    "Lights out.\nYou're covered."
+   ],
+   [
+    5.5,
+    15,
+    "For he shall give\nhis angels charge over thee,\nto keep thee\nin all thy ways."
+   ]
+  ],
+  "caption": "Lock the doors, check on the kids, set the alarm. Then rest. 😴\n\nThis promise was written for people who lived with real danger. God says He gives His angels charge over you, to keep you in all your ways. Not only when you sleep. All your ways.\n\nGoodnight, friend. Type \"KEPT\" before you put the phone down, and pray this over someone you love.\n\nScripture: KJV",
+  "n": 20,
+  "media": "v12.mp4",
+  "poster": "v12.jpg"
+ }
+]
