@@ -1,5 +1,7 @@
 # Love God. — Daily Content Guide
 
+> **Read `SAINT_PETER_PLAN.md` first (Dustin's decision, Dec 10, 2026).** Saint Peter now owns the post plan: how many posts, which kinds and what times. His plan overrides the "20 posts/day" table, its totals and the "Volume plan" below. Everything else in this guide still applies.
+
 This is the rulebook for the daily posting run. Follow it exactly.
 
 ## The page
