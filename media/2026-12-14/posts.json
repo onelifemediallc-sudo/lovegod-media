@@ -28,7 +28,9 @@
   "reel_ref": "Psalm 46:5 (KJV)",
   "n": 1,
   "media": "v1.mp4",
-  "poster": "v1.jpg"
+  "poster": "v1.jpg",
+  "metricool_id": 466198404,
+  "scheduled": "auto"
  },
  {
   "time": "08:00",
@@ -58,7 +60,9 @@
   },
   "n": 2,
   "media": "p1.png",
-  "alt": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest. JOSHUA 1:9 (KJV)"
+  "alt": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest. JOSHUA 1:9 (KJV)",
+  "metricool_id": 466198418,
+  "scheduled": "auto"
  },
  {
   "time": "09:00",
@@ -89,7 +93,9 @@
   "reel_ref": "Isaiah 54:10 (KJV)",
   "n": 3,
   "media": "v2.mp4",
-  "poster": "v2.jpg"
+  "poster": "v2.jpg",
+  "metricool_id": 466198432,
+  "scheduled": "auto"
  },
  {
   "time": "10:00",
@@ -115,7 +121,9 @@
   "reel_ref": "Matthew 28:20b (KJV)",
   "n": 4,
   "media": "v3.mp4",
-  "poster": "v3.jpg"
+  "poster": "v3.jpg",
+  "metricool_id": 466198444,
+  "scheduled": "auto"
  },
  {
   "time": "10:30",
@@ -134,7 +142,9 @@
   "size": 62,
   "n": 5,
   "media": "p2.png",
-  "alt": "If you could set down one heavy thing today and hand it to God, what would it be? Name it below. We'll pray."
+  "alt": "If you could set down one heavy thing today and hand it to God, what would it be? Name it below. We'll pray.",
+  "metricool_id": 466198459,
+  "scheduled": "auto"
  },
  {
   "time": "11:00",
@@ -165,7 +175,9 @@
   "reel_ref": "Daniel 6:22a (KJV)",
   "n": 6,
   "media": "v4.mp4",
-  "poster": "v4.jpg"
+  "poster": "v4.jpg",
+  "metricool_id": 466198696,
+  "scheduled": "auto"
  },
  {
   "time": "11:30",
@@ -195,7 +207,9 @@
   },
   "n": 7,
   "media": "p3.png",
-  "alt": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness. LAMENTATIONS 3:22-23 (KJV)"
+  "alt": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness. LAMENTATIONS 3:22-23 (KJV)",
+  "metricool_id": 466198700,
+  "scheduled": "auto"
  },
  {
   "time": "12:00",
@@ -221,7 +235,9 @@
   "reel_ref": "Exodus 14:13a (KJV)",
   "n": 8,
   "media": "v5.mp4",
-  "poster": "v5.jpg"
+  "poster": "v5.jpg",
+  "metricool_id": 466198721,
+  "scheduled": "auto"
  },
  {
   "time": "13:00",
@@ -247,7 +263,9 @@
   "reel_ref": "Genesis 16:13a (KJV)",
   "n": 9,
   "media": "v6.mp4",
-  "poster": "v6.jpg"
+  "poster": "v6.jpg",
+  "metricool_id": 466198737,
+  "scheduled": "auto"
  },
  {
   "time": "14:00",
@@ -266,7 +284,9 @@
   "size": 62,
   "n": 10,
   "media": "p4.png",
-  "alt": "Who's in the hospital, in a hard season, or far from God this Christmas? Leave a first name. We'll pray for them."
+  "alt": "Who's in the hospital, in a hard season, or far from God this Christmas? Leave a first name. We'll pray for them.",
+  "metricool_id": 466198752,
+  "scheduled": "auto"
  },
  {
   "time": "15:00",
@@ -297,7 +317,9 @@
   "reel_ref": "SEND THIS",
   "n": 11,
   "media": "v7.mp4",
-  "poster": "v7.jpg"
+  "poster": "v7.jpg",
+  "metricool_id": 466199032,
+  "scheduled": "auto"
  },
  {
   "time": "15:30",
@@ -314,7 +336,9 @@
   "size": 70,
   "n": 12,
   "media": "p5.png",
-  "alt": "Finish the sentence: \"I thought it was the end of me, but God...\""
+  "alt": "Finish the sentence: \"I thought it was the end of me, but God...\"",
+  "metricool_id": 466199048,
+  "scheduled": "auto"
  },
  {
   "time": "16:00",
@@ -340,7 +364,9 @@
   "reel_ref": "YOUR QUESTION",
   "n": 13,
   "media": "v8.mp4",
-  "poster": "v8.jpg"
+  "poster": "v8.jpg",
+  "metricool_id": 466199076,
+  "scheduled": "auto"
  },
  {
   "time": "17:00",
@@ -362,7 +388,9 @@
   "kref": "ISAIAH 35:4 (KJV)",
   "n": 14,
   "media": "p6.png",
-  "alt": "Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you."
+  "alt": "Say to them that are of a fearful heart, Be strong, fear not: behold, your God will come with vengeance, even God with a recompence; he will come and save you.",
+  "metricool_id": 466199086,
+  "scheduled": "auto"
  },
  {
   "time": "17:30",
@@ -393,7 +421,9 @@
   "reel_ref": "PRAY WITH US",
   "n": 15,
   "media": "v9.mp4",
-  "poster": "v9.jpg"
+  "poster": "v9.jpg",
+  "metricool_id": 466199101,
+  "scheduled": "auto"
  },
  {
   "time": "18:00",
@@ -412,7 +442,9 @@
   "size": 60,
   "n": 16,
   "media": "p7.png",
-  "alt": "Me in November: \"This year I'm keeping December simple.\" Me in December: 2 cantatas, 3 programs, and 6 dozen cookies."
+  "alt": "Me in November: \"This year I'm keeping December simple.\" Me in December: 2 cantatas, 3 programs, and 6 dozen cookies.",
+  "metricool_id": 466199319,
+  "scheduled": "auto"
  },
  {
   "time": "19:00",
@@ -438,7 +470,9 @@
   "reel_ref": "Isaiah 9:2 (KJV)",
   "n": 17,
   "media": "v10.mp4",
-  "poster": "v10.jpg"
+  "poster": "v10.jpg",
+  "metricool_id": 466199329,
+  "scheduled": "auto"
  },
  {
   "time": "19:30",
@@ -466,7 +500,9 @@
   },
   "n": 18,
   "media": "p8.png",
-  "alt": "He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD. PSALM 112:7 (KJV)"
+  "alt": "He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD. PSALM 112:7 (KJV)",
+  "metricool_id": 466199348,
+  "scheduled": "auto"
  },
  {
   "time": "20:00",
@@ -492,7 +528,9 @@
   "reel_ref": "Psalm 4:8 (KJV)",
   "n": 19,
   "media": "v11.mp4",
-  "poster": "v11.jpg"
+  "poster": "v11.jpg",
+  "metricool_id": 466199361,
+  "scheduled": "auto"
  },
  {
   "time": "21:30",
@@ -518,6 +556,8 @@
   "reel_ref": "Psalm 34:7 (KJV)",
   "n": 20,
   "media": "v12.mp4",
-  "poster": "v12.jpg"
+  "poster": "v12.jpg",
+  "metricool_id": 466199375,
+  "scheduled": "auto"
  }
 ]
