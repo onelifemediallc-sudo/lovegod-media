@@ -7,7 +7,7 @@
 **Saint Peter's own rules when he changes it:** every post stays KJV and within Church of the Nazarene beliefs; one test at a time, compared against what we do now; he never replies to or messages anyone; and he tells Dustin every change, and why, in his next report.
 
 ## Current plan
-**From:** Sat Dec 12, 2026 (posts for Dec 10 and Dec 11 are already made). **Same as Dustin's Dec 3 plan, no changes yet.**
+**From:** Mon Dec 14, 2026. **One change from Dustin's Dec 3 plan:** the question reel and the 4:00 PM verse reel swap places (rows 6 and 13). Same 20 posts, same 12 reels and 8 pictures, same times.
 
 | # | Time (ET) | Type |
 |---|---|---|
@@ -16,14 +16,14 @@
 | 3 | 9:00 AM | Video: verse reel |
 | 4 | 10:00 AM | Video: verse reel |
 | 5 | 10:30 AM | Picture: engagement graphic |
-| 6 | 11:00 AM | Video: question reel |
+| 6 | 11:00 AM | Video: verse reel (a true Bible story with real danger or rescue; one of the day's strongest) |
 | 7 | 11:30 AM | Picture: verse graphic (paper) |
 | 8 | 12:00 PM | Video: verse reel |
 | 9 | 1:00 PM | Video: verse reel |
 | 10 | 2:00 PM | Picture: prayer prompt graphic |
 | 11 | 3:00 PM | Video: engagement reel |
 | 12 | 3:30 PM | Picture: engagement graphic |
-| 13 | 4:00 PM | Video: verse reel |
+| 13 | 4:00 PM | Video: question reel |
 | 14 | 5:00 PM | Picture: verse graphic (solid teal) |
 | 15 | 5:30 PM | Video: prayer reel |
 | 16 | 6:00 PM | Picture: humor / church-life graphic |
@@ -33,7 +33,8 @@
 | 20 | 9:30 PM | Video: night verse reel |
 
 ## Tests running
-- None yet. (Saint Peter is gathering a few days of real data first, as Dustin asked.)
+- **Story reel at 11 AM, question reel at 4 PM** (started Sun Dec 13 by moving that day's posts in Metricool; in this plan from Mon Dec 14). Why: Facebook shows only about the first 6 reels a day (reels 1-6 seen 39 of 48 times, reels 7-12 seen 0 of 49, Dec 4-11). The 11 AM reel is the 4th of the day. Question reels there averaged 76 views (Dec 5-11 minus Dec 7), while verse/story reels in the other morning slots averaged about 163. **Compare:** the 11 AM reel's views on Dec 13-16 against 76. **Judge:** Thu Dec 17 morning report. Keep it if the 11 AM average beats 120; otherwise switch back.
 
 ## Change log
 - 2026-12-10: Plan file created, copying Dustin's Dec 3 plan. No changes.
+- 2026-12-12 (night run): Swapped row 6 (11:00 AM) to a story verse reel and row 13 (4:00 PM) to the question reel, from Mon Dec 14. Reel count, picture count and times unchanged; videos still at least 60 minutes apart.
