@@ -11,6 +11,8 @@
 
 **The 3 new cards (rows 4, 10 and 12):** a KJV fear-and-trust verse (looked up, never from memory) whose caption **opens on the real, dramatic moment** behind it, like the John 14:1 card ("It was the last supper...") and the Psalm 56:3 card (David captured in Gath). Prefer well-known verses not used in the last 7 days (for example Isaiah 41:10, Psalm 23:4, Psalm 27:1, Deuteronomy 31:6, Psalm 91:1-2), and don't repeat a verse used that day.
 
+**One Bible story per day (from Wed Dec 16):** don't tell the same Bible story twice on the same day, even with different verses. On Tue Dec 15, David and the lion and the bear is told on both the 8:00 AM and the 1:30 PM cards. Give every post that day its own story, so a reader who sees two of them doesn't get a repeat.
+
 | # | Time (ET) | Type |
 |---|---|---|
 | 1 | 7:00 AM | Video: morning verse reel |
@@ -44,3 +46,4 @@ Totals: 9 reels (rows 1, 3, 5, 7, 9, 11, 14, 16, 18) and 11 pictures. Videos sta
 - 2026-12-10: Plan file created, copying Dustin's Dec 3 plan. No changes.
 - 2026-12-12 (night run): Swapped row 6 (11:00 AM) to a story verse reel and row 13 (4:00 PM) to the question reel, from Mon Dec 14. Reel count, picture count and times unchanged; videos still at least 60 minutes apart.
 - 2026-12-13 (night run): Dustin's decision at the Dec 13 Town Hall ("thats fine"): 9 reels + 11 pictures a day, from Tue Dec 15. Dropped the 7:00 PM, 8:00 PM and 9:30 PM reels; added fear-and-trust scripture paper cards at 9:30 AM, 12:30 PM and 1:30 PM that open on a real, dramatic moment. Still 20 posts; videos still at least 60 minutes apart.
+- 2026-12-14 (night run): Added "one Bible story per day" (from Wed Dec 16), after Tue Dec 15 told David and the lion and the bear on two cards. Post count, kinds and times unchanged; no new test.
