@@ -22,6 +22,12 @@ Dustin, Dec 23: "ok lets focus on getting a few post to go viral." **First targe
 - **On Christmas Day too:** the big shots stay on fear, worry, trouble or grief, for people who are hurting that day. Tell the Christmas story on the other posts (our Nativity verse cards have been small so far).
 - Their designs follow the day A / day B rotation below, unchanged.
 
+**Big shots for Mon Dec 28 (day A, both in the current design). Look both verses up in the KJV again before making the cards:**
+- **8:00 AM: John 14:18**, "I will not leave you comfortless: I will come to you." Open on the room at the last supper, with the disciples about to be left without Him in sight. It ran once, on Sat Dec 19 at 7:30 PM, so write a new caption with a new angle (someone facing an empty house after the holidays), not a repost.
+- **11:30 AM: Psalm 27:13**, "I had fainted, unless I had believed to see the goodness of the LORD in the land of the living." Open on David's trouble as verse 12 tells it: false witnesses had risen up against him, and people who breathed out cruelty. The psalm doesn't say when in David's life this was, so don't name a time or place.
+- Don't use the last supper or Psalm 27 on any other post that day.
+- **Rest the David in Gath story (Psalm 34 and Psalm 56) until Fri Jan 1, 2027.** It has been told a lot lately.
+
 **Keep these for the reels, Fri Dec 25 through Mon Dec 28:** eight animations are waiting for Dustin's approval. Don't use these verses or their stories on any post those four days: John 11:35 (Lazarus), Isaiah 43:2, Matthew 8:3 (the leper), Psalm 147:3, 2 Kings 6:17, 1 John 1:9, Luke 19:10 (Zacchaeus), Nehemiah 4:14.
 
 ## Rules for the verse cards
@@ -75,3 +81,4 @@ Totals: **13 posts: 2 reels (rows 3 and 5) and 11 pictures.** Videos stay at lea
 - 2026-12-23 (night run): **From Fri Dec 25: 13 posts a day, 2 morning reels (10:00 and 11:00 AM) + the same 11 pictures** (Dustin: "lets do that now"). Dropped the 7:00 AM, 9:00 AM, 12:00 PM, 1:00 PM, 3:00 PM, 4:00 PM and 5:30 PM reels. Thu Dec 24 stays at 20. Closed the 9 + 11 test.
 - 2026-12-23 (night run): **Added the two daily big shot posts, 8:00 AM and 11:30 AM, from Fri Dec 25** (Dustin: "ok lets focus on getting a few post to go viral."). Designs, rotation and picture times unchanged.
 - 2026-12-23 (night run): Noted that Dustin gave Saint Peter full authority over the schedule, the number of posts and the mix, and took out the old line that said a change needed Dustin's yes.
+- 2026-12-26 (night run): Named the two big shots for Mon Dec 28: John 14:18 at 8:00 AM and Psalm 27:13 at 11:30 AM. Why: both last supper cards run in the morning passed 200 reach (John 14:1 7,673; John 14:27 441), and a person's own words of faith have done well (Psalm 27:10 reached 615). Rested the David in Gath story until Fri Jan 1. Post count, kinds, times and designs unchanged.
