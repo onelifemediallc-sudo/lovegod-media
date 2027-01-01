@@ -1,0 +1,334 @@
+[
+ {
+  "time": "08:00",
+  "label": "8:00 AM",
+  "kind": "Picture: verse graphic · design 10 (Stacked type) · BIG SHOT (day B2)",
+  "design": "10",
+  "ref": "Isaiah 41:10a",
+  "verses": 1,
+  "media": "p1.png",
+  "stacked": {
+   "ref": "ISAIAH 41:10a",
+   "stack": [
+    [
+     "Fear thou not;",
+     118,
+     "DT",
+     700
+    ],
+    [
+     "for I am with thee:",
+     86,
+     "T",
+     600
+    ],
+    [
+     "be not dismayed;",
+     104,
+     "DT",
+     700
+    ],
+    [
+     "for I am thy God:",
+     86,
+     "T",
+     600
+    ]
+   ],
+   "tag": [
+    "Not cast away. Chosen."
+   ]
+  },
+  "caption": "God's people were surrounded. 🛡️\n\nIn Isaiah 41, Israel had enemies \"incensed against\" them, people striving with them and making war against them. They were small, and they felt forgotten.\n\nSo God spoke to them by name. He called Israel His servant and said: I have chosen thee, and not cast thee away.\n\nThen came one of the most loved promises in the Bible: Fear thou not; for I am with thee: be not dismayed; for I am thy God.\n\nIf you feel outnumbered this morning, or like people have written you off, hear it again. You are not thrown away. You are chosen, and He is with you.\n\nType \"NOT CAST AWAY\" if you needed that today. Then send this to one person who feels forgotten right now.\n\nScripture: KJV",
+  "n": 1
+ },
+ {
+  "time": "09:30",
+  "label": "9:30 AM",
+  "kind": "Picture: verse graphic · current design (paper), danger story",
+  "design": "current",
+  "ref": "Daniel 6:22a",
+  "verses": 1,
+  "media": "p2.png",
+  "paper": {
+   "ref": "DANIEL 6:22a",
+   "verse": [
+    "My God hath sent his angel,",
+    "and hath shut",
+    "the lions' mouths,",
+    "that they have not hurt me:"
+   ],
+   "hi": 2,
+   "tag": [
+    "The lions were real.",
+    "So was God."
+   ],
+   "motif": "book",
+   "layout": "A",
+   "accent": "yellow"
+  },
+  "caption": "The stone rolled over the mouth of the den, and the king sealed it with his own ring. 🦁\n\nDaniel had served kings for years. His enemies had tricked the king into a law they knew Daniel would break, because he prayed to his God three times a day, windows open, just as he always had. So they threw him to the lions.\n\nThe king couldn't sleep that night. He wouldn't eat. At the first light he hurried to the den and called out, asking whether Daniel's God had been able to deliver him.\n\nAnd from inside the den came Daniel's voice: My God hath sent his angel, and hath shut the lions' mouths, that they have not hurt me.\n\nWhatever is circling you this morning, your God sees the den. He hasn't left you in it alone.\n\nWhat lion are you facing right now? Name it in a word or two, and we'll pray. Then share this with someone who feels thrown to the lions.\n\nScripture: KJV",
+  "n": 2
+ },
+ {
+  "time": "10:00",
+  "label": "10:00 AM",
+  "kind": "Video: verse reel (morning)",
+  "ref": "Psalm 143:8a",
+  "verses": 1,
+  "media": "v1.mp4",
+  "poster": "v1.jpg",
+  "music": "sunrise",
+  "title": "In the Morning | Psalm 143:8",
+  "reel_ref": "Psalm 143:8a (KJV)",
+  "scenes": [
+   [
+    -0.7,
+    4.6,
+    "Before the phone.\nBefore the news.\nPray this."
+   ],
+   [
+    4.6,
+    15,
+    "Cause me to hear\nthy lovingkindness\nin the morning;\nfor in thee\ndo I trust:"
+   ]
+  ],
+  "caption": "Say this before you check a single notification today. ☀️\n\nCause me to hear thy lovingkindness in the morning; for in thee do I trust.\n\nDavid prayed this when he was worn down. A few verses earlier in Psalm 143 he says the enemy had persecuted his soul and made him dwell in darkness, and his spirit was overwhelmed. He didn't ask for an easy day. He asked to hear God's love first, before everything else got loud.\n\nThat's a good way to start a Saturday.\n\nComment \"IN THEE I TRUST\" if you're giving Him the first minute of your day, and share this with someone who wakes up already anxious.\n\nScripture: KJV",
+  "n": 3
+ },
+ {
+  "time": "10:30",
+  "label": "10:30 AM",
+  "kind": "Picture: engagement graphic (name your struggle)",
+  "verses": 0,
+  "media": "p3.png",
+  "size": 62,
+  "lines": [
+   "The year is new.",
+   "The struggle isn't.",
+   "",
+   "What are you still",
+   "fighting on day 2?",
+   "",
+   "One word. We'll pray."
+  ],
+  "caption": "Nobody talks about January 2nd. 💬\n\nThe countdown is over. The confetti's swept up. And the thing you hoped would stay in 2026 woke up with you this morning: the anxiety, the loneliness, the grief, the habit, the money stress, the marriage that's still hard.\n\nThat doesn't mean you failed the new year. It means you're human, and you need people praying with you.\n\nSo tell us. One word is enough. We'll read every one and pray over it today.\n\nAnd if you know someone who's quietly struggling this weekend, share this so they know they're not the only one.",
+  "n": 4
+ },
+ {
+  "time": "11:00",
+  "label": "11:00 AM",
+  "kind": "Video: question reel (share your story)",
+  "ref": "YOUR STORY",
+  "verses": 0,
+  "media": "v2.mp4",
+  "poster": "v2.jpg",
+  "music": "walk",
+  "title": "Your Story | Trusting God",
+  "reel_ref": "YOUR STORY",
+  "scenes": [
+   [
+    -0.7,
+    5.2,
+    "What's the hardest\nthing you've ever\nhad to trust God with?"
+   ],
+   [
+    5.2,
+    10.2,
+    "And what did\nHe do?"
+   ],
+   [
+    10.2,
+    15,
+    "Tell it below.\nSomeone needs\nyour story."
+   ]
+  ],
+  "caption": "Some stories only get told when someone finally asks. 🙌\n\nThe diagnosis. The layoff. The child who walked away. The night you sat in the car in the driveway because you couldn't walk inside yet. The season you didn't know how you'd make it, and somehow you did.\n\nWhat's the hardest thing you've ever had to trust God with, and what did He do? Tell it below, even if it's still unfinished. Someone reading this is in the middle of the same thing right now.\n\nThen share this reel so your friends can tell theirs.",
+  "n": 5
+ },
+ {
+  "time": "11:30",
+  "label": "11:30 AM",
+  "kind": "Picture: verse graphic · design 2 (Split headline) · BIG SHOT (day B2)",
+  "design": "2",
+  "ref": "Philippians 4:6",
+  "verses": 1,
+  "media": "p4.png",
+  "split": {
+   "label": "THE PRISONER · PHILIPPIANS 1 & 4",
+   "headline": [
+    "He was in chains.",
+    "He wrote:",
+    "don't worry."
+   ],
+   "ref": "PHILIPPIANS 4:6",
+   "verse": [
+    "Be careful for nothing;",
+    "but in every thing",
+    "by prayer and supplication",
+    "with thanksgiving",
+    "let your requests",
+    "be made known unto God."
+   ],
+   "hi": 1
+  },
+  "caption": "Paul wrote this letter as a prisoner. ⛓️\n\nHe says so himself: his \"bonds in Christ\" were known all through the palace. He didn't know if he would live or die. Years earlier, in Philippi, the same church he was writing to, he had been beaten and his feet locked in the stocks.\n\nAnd from his chains he wrote: Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\n\n\"Careful\" here means anxious, full of worry. Paul wasn't saying your problems are small. He was saying: take every one of them to God.\n\nIf you were up at 3 AM with worry last night, this is for you.\n\nType \"EVERY THING\" and tell God one worry right now. Then send this to someone who can't sleep.\n\nScripture: KJV",
+  "n": 6
+ },
+ {
+  "time": "12:30",
+  "label": "12:30 PM",
+  "kind": "Picture: verse graphic · current design (paper), fear & trust",
+  "design": "current",
+  "ref": "Acts 7:56",
+  "verses": 1,
+  "media": "p5.png",
+  "paper": {
+   "ref": "ACTS 7:56",
+   "verse": [
+    "Behold, I see",
+    "the heavens opened,",
+    "and the Son of man",
+    "standing",
+    "on the right hand of God."
+   ],
+   "hi": 3,
+   "tag": [
+    "When they turn on you,",
+    "Jesus stands up."
+   ],
+   "motif": "mountains",
+   "layout": "A",
+   "accent": "yellow"
+  },
+  "caption": "The crowd was grinding their teeth, and Stephen knew what was coming. 🪨\n\nHe had just told the council the truth about Jesus, and they were furious. But Stephen, full of the Holy Ghost, looked up into heaven and said: Behold, I see the heavens opened, and the Son of man standing on the right hand of God.\n\nStanding. Other verses say Jesus sat down at the right hand of God. But as this man was about to be stoned for His name, Stephen saw Him standing.\n\nThey dragged Stephen out of the city. And as the stones came, he prayed for the very people throwing them: Lord, lay not this sin to their charge.\n\nIf people have turned on you for your faith, Jesus has not. He sees it all.\n\nShare this with a believer who is paying a price for following Jesus, and tell them you're standing with them too.\n\nScripture: KJV",
+  "n": 7
+ },
+ {
+  "time": "13:30",
+  "label": "1:30 PM",
+  "kind": "Picture: verse graphic · design 6 (Waves), fear & trust",
+  "design": "6",
+  "ref": "Jonah 2:7",
+  "verses": 1,
+  "media": "p6.png",
+  "waves": {
+   "ref": "JONAH 2:7",
+   "verse": [
+    "When my soul fainted within me",
+    "I remembered the LORD:",
+    "and my prayer came in unto thee,",
+    "into thine holy temple."
+   ],
+   "hi": 1,
+   "tag": [
+    "No place is too deep for prayer."
+   ]
+  },
+  "caption": "The sailors threw him over the side, and the sea closed over his head. 🌊\n\nJonah had run from God. Now he was sinking, and he described it like this: The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head.\n\nThen a great fish swallowed him. And from inside that fish, at the bottom of everything, Jonah prayed: When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple.\n\nHis prayer made it all the way up. Even after he'd run. Even from there.\n\nMaybe you got yourself into the mess you're in. Pray anyway. You are not too far down for God to hear you.\n\nComment \"HE HEARD ME\" if God ever met you at your lowest, and share this with someone who feels too far gone to pray.\n\nScripture: KJV",
+  "n": 8
+ },
+ {
+  "time": "14:00",
+  "label": "2:00 PM",
+  "kind": "Picture: prayer prompt (hospital this weekend)",
+  "verses": 0,
+  "media": "p7.png",
+  "size": 62,
+  "lines": [
+   "Someone you love",
+   "in the hospital",
+   "this weekend?",
+   "",
+   "Type their first name.",
+   "We'll pray."
+  ],
+  "caption": "Hospitals are lonely on the weekend. 🙏\n\nThe visitors thin out, the doctors you know are off, and the hours drag. Maybe it's your dad after surgery, your friend in the ICU, a newborn in the NICU, or a grandmother in a nursing home who doesn't get many visits.\n\nType their first name below. You don't have to share why. Everyone who reads this comment section, stop and pray for one name above yours.\n\nAnd share this, so more people can pray for the ones they love.",
+  "n": 9
+ },
+ {
+  "time": "15:30",
+  "label": "3:30 PM",
+  "kind": "Picture: engagement graphic (send to a person)",
+  "verses": 0,
+  "media": "p8.png",
+  "size": 58,
+  "lines": [
+   "Send this to the friend",
+   "who checks on everyone,",
+   "but nobody",
+   "checks on them.",
+   "",
+   "Today, you check on them."
+  ],
+  "caption": "Every group has one. 💛\n\nThe one who remembers your birthday. Who texts when your mom is sick. Who shows up with food and never asks for anything. The strong one.\n\nStrong people get tired too. They just don't say it.\n\nSend this to them right now and add one line: \"Thinking about you. How are you really doing?\" Then type their first name below so we can pray for them, too.",
+  "n": 10
+ },
+ {
+  "time": "17:00",
+  "label": "5:00 PM",
+  "kind": "Picture: verse graphic · current design (solid teal)",
+  "design": "current",
+  "ref": "Nahum 1:7",
+  "verses": 1,
+  "media": "p9.png",
+  "size": 64,
+  "lines": [
+   "The LORD is good,",
+   "a strong hold",
+   "in the day of trouble;",
+   "and he knoweth them",
+   "that trust in him."
+  ],
+  "kref": "NAHUM 1:7 (KJV)",
+  "caption": "Nahum is a short book that most people never read. It's only three chapters, and most of it is a warning to a cruel empire that had terrorized God's people. 🏰\n\nBut right in the middle of it is this: The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him.\n\nA strong hold was a fortress, the place people ran to when the enemy came. And notice the last part. He knows them. Not just a crowd of believers. You, by name.\n\nIf today was a day of trouble, run to Him tonight.\n\nType \"STRONG HOLD\" if He's been your safe place, and share this with someone who had a hard week.\n\nScripture: KJV",
+  "n": 11
+ },
+ {
+  "time": "18:00",
+  "label": "6:00 PM",
+  "kind": "Picture: humor / church life",
+  "verses": 0,
+  "media": "p10.png",
+  "size": 58,
+  "lines": [
+   "Saturday night:",
+   "\"We're getting to church",
+   "early tomorrow.\"",
+   "",
+   "Sunday morning:",
+   "the whole family",
+   "looking for one shoe."
+  ],
+  "caption": "Every. Single. Week. 😂👟\n\nYou laid out the clothes. You set two alarms. You promised yourself this was the week you'd actually have time to grab coffee in the lobby.\n\nThen Sunday morning hits and one child has one shoe, the other can't find their Bible, and somebody is crying in the car (it might be you).\n\nTag the family that walks in during the second song. We love you. We're right behind you.",
+  "n": 12
+ },
+ {
+  "time": "19:30",
+  "label": "7:30 PM",
+  "kind": "Picture: verse graphic · current design (paper)",
+  "design": "current",
+  "ref": "Psalm 63:6",
+  "verses": 1,
+  "media": "p11.png",
+  "paper": {
+   "ref": "PSALM 63:6",
+   "verse": [
+    "When I remember thee",
+    "upon my bed,",
+    "and meditate on thee",
+    "in the night watches."
+   ],
+   "hi": 2,
+   "tag": [
+    "Can't sleep?",
+    "Think on Him."
+   ],
+   "motif": "rainbow",
+   "layout": "B",
+   "accent": "teal"
+  },
+  "caption": "David wrote this one in the desert. 🌙\n\nThe title of Psalm 63 says it's \"A Psalm of David, when he was in the wilderness of Judah.\" Dry ground, no water, far from home. And lying awake at night, he didn't scroll through his worries. He turned his thoughts to God.\n\nWhen I remember thee upon my bed, and meditate on thee in the night watches.\n\nThe night watches were the long hours of the dark. If tonight is one of those long ones, try what David did. Remember what God has already done for you. Say it back to Him, one thing at a time, until you drift off.\n\nType \"NIGHT WATCH\" if you'll pray before you sleep, and share this with a friend who lies awake.\n\nScripture: KJV",
+  "n": 13
+ }
+]
